@@ -1,35 +1,36 @@
 "it's a small world" Holiday	Operating	2	3	5
 Adventureland Treehouse inspired by Walt Disney's Swiss Family Robinson	Operating	1	1	0
-Alice in Wonderland	Operating	9	14	10
+Alice in Wonderland	Operating	9	14	15
 Astro Orbitor	Operating	3	6	5
-Autopia	Operating	3	6	5
-Big Thunder Mountain Railroad	Operating	6	12	5
+Autopia	Operating	5	12	10
+Big Thunder Mountain Railroad	Operating	8	13	20
 Buzz Lightyear Astro Blasters	Operating	4	12	5
 Casey Jr. Circus Train	Operating	2	2	5
-Chip 'n' Dale's GADGETcoaster	Operating	5	12	5
-Disneyland Monorail	Operating	4	14	15
-Disneyland Railroad - Mickey's Toontown	Operating	1	1	5
-Disneyland Railroad - New Orleans Square	Operating	1	1	5
-Disneyland Railroad - Tomorrowland	Operating	1	1	5
-Disneyland Railroad Main Street, U.S.A. Station	Operating	1	1	5
-Dumbo the Flying Elephant	Operating	14	28	20
+Chip 'n' Dale's GADGETcoaster	Operating	4	12	5
+Disneyland Monorail	Operating	9	14	15
+Disneyland Railroad - Mickey's Toontown	Operating	2	2	5
+Disneyland Railroad - New Orleans Square	Operating	2	2	5
+Disneyland Railroad - Tomorrowland	Operating	2	2	5
+Disneyland Railroad Main Street, U.S.A. Station	Operating	2	2	5
+Dumbo the Flying Elephant	Operating	16	29	20
 Finding Nemo Submarine Voyage	Operating	3	11	5
-Haunted Mansion Holiday	Operating	12	26	13
-Indiana Jones Adventure	Down	28	49	0
+Haunted Mansion Holiday	Operating	13	26	13
+Indiana Jones Adventure	Operating	29	46	25
 Jungle Cruise	Operating	2	4	5
 King Arthur Carrousel	Operating	2	1	5
 Mad Tea Party	Operating	2	2	5
-Mickey & Minnie's Runaway Railway	Operating	6	18	5
-Millennium Falcon: Smugglers Run	Operating	17	38	15
+Matterhorn Bobsleds	Operating	22	52	5
+Mickey & Minnie's Runaway Railway	Operating	5	18	5
+Millennium Falcon: Smugglers Run	Operating	16	38	15
 Mr. Toad's Wild Ride	Operating	3	8	5
-Peter Pan's Flight	Operating	33	41	35
+Peter Pan's Flight	Operating	32	41	35
 Pinocchio's Daring Journey	Operating	2	3	5
-Pirates of the Caribbean	Operating	9	22	15
-Roger Rabbit's Car Toon Spin	Operating	3	17	5
+Pirates of the Caribbean	Operating	9	24	10
+Roger Rabbit's Car Toon Spin	Down	3	17	0
 Snow White's Enchanted Wish	Operating	3	7	5
-Space Mountain	Operating	24	51	40
+Space Mountain	Operating	30	57	40
 Star Tours - The Adventures Continue	Operating	3	6	5
-Star Wars: Rise of the Resistance	Down	48	69	0
+Star Wars: Rise of the Resistance	Operating	50	69	35
 Storybook Land Canal Boats	Operating	5	5	10
-The Many Adventures of Winnie the Pooh	Operating	3	12	5
-Tiana's Bayou Adventure	Operating	1	8	5
+The Many Adventures of Winnie the Pooh	Operating	3	11	5
+Tiana's Bayou Adventure	Operating	2	8	5
