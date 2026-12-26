@@ -1,34 +1,35 @@
-"it's a small world" Holiday	Closed	40	29	0
-Adventureland Treehouse inspired by Walt Disney's Swiss Family Robinson	Closed	4	7	0
-Alice in Wonderland	Closed	6	30	0
-Astro Orbitor	Closed	1	23	0
-Autopia	Closed	1	22	0
-Big Thunder Mountain Railroad	Closed	7	41	0
-Buzz Lightyear Astro Blasters	Closed	1	29	0
-Casey Jr. Circus Train	Closed	1	13	0
-Chip 'n' Dale's GADGETcoaster	Closed	4	33	0
-Disneyland Monorail	Closed	2	6	0
-Disneyland Railroad	Closed	12	17	0
-Dumbo the Flying Elephant	Closed	1	25	0
-Finding Nemo Submarine Voyage	Closed	1	24	0
-Goofy's How-to-Play Yard	Closed	1	1	0
-Haunted Mansion Holiday	Closed	14	56	0
-Indiana Jones Adventure	Closed	21	54	0
-Jungle Cruise	Closed	1	24	0
-King Arthur Carrousel	Closed	1	7	0
-Mad Tea Party	Closed	1	10	0
-Matterhorn Bobsleds	Closed	8	52	0
-Mickey & Minnie's Runaway Railway	Closed	8	40	0
-Millennium Falcon: Smugglers Run	Closed	115	33	0
-Mr. Toad's Wild Ride	Closed	1	18	0
-Peter Pan's Flight	Closed	26	35	0
-Pinocchio's Daring Journey	Closed	1	13	0
-Pirates of the Caribbean	Closed	1	26	0
-Roger Rabbit's Car Toon Spin	Closed	3	37	0
-Snow White's Enchanted Wish	Closed	1	21	0
-Space Mountain	Closed	14	60	0
-Star Tours - The Adventures Continue	Closed	2	33	0
-Star Wars: Rise of the Resistance	Closed	42	69	0
-Storybook Land Canal Boats	Closed	2	19	0
-The Many Adventures of Winnie the Pooh	Closed	1	9	0
-Tiana's Bayou Adventure	Closed	210	55	0
+"it's a small world" Holiday	Operating	26	29	5
+Alice in Wonderland	Operating	8	30	10
+Astro Orbitor	Operating	1	23	5
+Autopia	Operating	1	22	5
+Big Thunder Mountain Railroad	Operating	10	41	10
+Buzz Lightyear Astro Blasters	Operating	1	29	5
+Casey Jr. Circus Train	Operating	1	13	5
+Chip 'n' Dale's GADGETcoaster	Operating	3	33	5
+Disneyland Monorail	Operating	3	6	15
+Disneyland Railroad - Mickey's Toontown	Operating	2	2	5
+Disneyland Railroad - New Orleans Square	Operating	2	2	5
+Disneyland Railroad - Tomorrowland	Operating	2	2	5
+Disneyland Railroad Main Street, U.S.A. Station	Operating	2	2	5
+Dumbo the Flying Elephant	Operating	5	25	10
+Finding Nemo Submarine Voyage	Operating	1	24	5
+Haunted Mansion Holiday	Operating	18	56	13
+Indiana Jones Adventure	Operating	24	54	20
+Jungle Cruise	Operating	4	24	5
+King Arthur Carrousel	Operating	1	7	5
+Mad Tea Party	Operating	1	10	5
+Matterhorn Bobsleds	Down	12	52	0
+Mickey & Minnie's Runaway Railway	Operating	11	40	5
+Millennium Falcon: Smugglers Run	Operating	70	33	5
+Mr. Toad's Wild Ride	Operating	1	18	5
+Peter Pan's Flight	Operating	28	35	35
+Pinocchio's Daring Journey	Operating	1	13	5
+Pirates of the Caribbean	Operating	1	26	5
+Roger Rabbit's Car Toon Spin	Operating	5	37	5
+Snow White's Enchanted Wish	Operating	2	21	5
+Space Mountain	Operating	19	60	20
+Star Tours - The Adventures Continue	Operating	6	33	5
+Star Wars: Rise of the Resistance	Down	43	69	0
+Storybook Land Canal Boats	Operating	5	19	5
+The Many Adventures of Winnie the Pooh	Operating	1	9	5
+Tiana's Bayou Adventure	Operating	127	55	5
